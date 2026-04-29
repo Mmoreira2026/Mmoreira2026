@@ -1,16 +1,18 @@
-## Hi there 👋
+## boas vindas ao meu perfil 💍​😉​
 
-<!--
-**Mmoreira2026/Mmoreira2026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Meu nome é Maria Clara Moreira
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- estou me desenvolvendo na linguagem programação 
+- Utiliso esse espaço pra minha organização e compartilhamento dos meus projetos desenvolvidos.
+
+
+
+## Você pode entrar em contato comigo 
+
+- m.moreira28@escola.pr.gov.br
+
+@MariaClaraMoreira4003
+
+![](https://media.tenor.com/fKutVkW8_2IAAAAm/zack2001.webp)
+![](https://media.tenor.com/nOH6wyelNB8AAAAM/tom-tom-and-jerry.gif)
