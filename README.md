@@ -16,3 +16,5 @@ Meu nome é Maria Clara Moreira
 
 ![](https://media.tenor.com/fKutVkW8_2IAAAAm/zack2001.webp)
 ![](https://media.tenor.com/nOH6wyelNB8AAAAM/tom-tom-and-jerry.gif)
+
+![](https://media.tenor.com/nDEsMw2HzFwAAAAM/huh-what.gif)
